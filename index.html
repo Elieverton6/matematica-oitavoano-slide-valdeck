@@ -14,7 +14,7 @@
         <div class="logo">M</div>
         <div class="title-wrap">
           <h1>Resumo de Matemática — 8º Ano</h1>
-          <p>Turma do Ensino Médio (aulas objetivas)</p>
+          <p>Turma do Ensino Fundamental (aulas objetivas)</p>
         </div>
       </div>
       
@@ -235,8 +235,10 @@
     document.addEventListener('DOMContentLoaded', function() {
       const bgImages = [
         'imagem1.jpg',  // URL-encoded para espaços e vírgulas
-        'imagem2.jpg',  // Ajuste se necessário
-        'imagem3.png'  // Encoded para caracteres especiais
+        'imagem2.png',  // Ajuste se necessário
+        'imagem3.png',  // Encoded para caracteres especiais
+        'imagem4.png', // Encoded para caracteres especiais
+        'imagem5.png'  // Encoded para caracteres especiais
       ];
       let bgIndex = 0;
 
@@ -256,7 +258,7 @@
       }
       
       updateBackground(); // Define a imagem inicial assim que a página carrega
-      // setInterval(updateBackground, 10000); // Muda a imagem a cada 10 segundos
+      setInterval(updateBackground, 10000); // Muda a imagem a cada 10 segundos
     });
     // =========== FIM DO SLIDESHOW DE BACKGROUND ===========
 
